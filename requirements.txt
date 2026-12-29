@@ -2,4 +2,5 @@ streamlit>=1.42,<2
 google-genai>=1.11,<2
 pymupdf>=1.25,<2
 python-dotenv>=1.0,<2
+sentence-transformers>=3.4,<6
 pytest>=8,<9
